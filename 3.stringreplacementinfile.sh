@@ -20,4 +20,5 @@ then
     else
         echo "$name is another type of file"
     fi
-    
+fi
+vim $name
